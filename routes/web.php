@@ -10,7 +10,7 @@ Route::get('/dashboard', [ProductController::class, 'index'])
     ->middleware(['auth'])
     ->name('dashboard');
 
-Route::middleware('auth')->group(function () {
+    Route::middleware('auth')->group(function () {
 
     Route::resource('products', ProductController::class);
 });
